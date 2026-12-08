@@ -1,4 +1,5 @@
-# Laboratorio 01: Configuración de Servicios Cliente-Servidor | Lab 01: Client-Server Services Configuration
+# Laboratorio 01: Configuración de Servicios Cliente-Servidor | 
+Lab 01: Client-Server Services Configuration
 
 ![Topología / Topology](topologia.png)
 
